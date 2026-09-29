@@ -1,0 +1,7 @@
+{
+  "id": "paseo-browser-recorder",
+  "description": "browser_record_start / browser_record_stop tools that record a Paseo browser tab to video in the background",
+  "requirements": {
+    "paseo": ">=0.10.1"
+  }
+}
