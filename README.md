@@ -21,7 +21,16 @@ Requires Paseo 0.10.1+, the desktop app (it hosts the browser), browser tools en
 paseo plugin install github:nickmaglowsch/paseo-browser-recorder
 ```
 
-Agents created before the install don't get the tools. Start a new agent, or call the endpoint directly (see the companion skill: [paseo-qa-recording-skill](https://github.com/nickmaglowsch/paseo-qa-recording-skill)).
+Agents created before the install don't get the tools. Start a new agent, or use `skills/paseo-qa-recording/record.py` to call the endpoint directly.
+
+## Claude Code skill
+
+`skills/paseo-qa-recording/` is a Claude Code skill that uses this plugin. Ask something like "record a QA proof of the checkout flow in the Paseo browser". The agent starts a recording, drives the flow with the `browser_*` tools, stops the recording, and reports the video path with ffprobe stats.
+
+```bash
+git clone https://github.com/nickmaglowsch/paseo-browser-recorder /tmp/paseo-browser-recorder
+cp -r /tmp/paseo-browser-recorder/skills/paseo-qa-recording ~/.claude/skills/
+```
 
 ## Limits
 
