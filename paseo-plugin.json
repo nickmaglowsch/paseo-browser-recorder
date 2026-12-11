@@ -1,7 +1,10 @@
 {
   "id": "paseo-browser-recorder",
-  "description": "browser_record_start / browser_record_stop tools that record a Paseo browser tab to video in the background",
+  "name": "Browser Recorder",
+  "description": "Records Paseo browser tabs to video in the background and plays recordings inline in chat.",
+  "icon": "assets/icon.png",
+  "media": ["assets/screenshot.png", "assets/demo.mp4"],
   "requirements": {
-    "paseo": ">=0.10.1"
+    "paseo": ">=0.21.0"
   }
 }
